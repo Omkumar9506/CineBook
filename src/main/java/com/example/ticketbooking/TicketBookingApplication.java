@@ -9,7 +9,6 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class TicketBookingApplication {
 
     public static void main(String[] args) {
-        // Avoid legacy JVM timezone IDs (e.g. Asia/Calcutta) rejected by PostgreSQL 16.
         TimeZone.setDefault(TimeZone.getTimeZone("UTC"));
         SpringApplication.run(TicketBookingApplication.class, args);
     }
